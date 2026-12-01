@@ -1,13 +1,13 @@
 {
   "id": "grok",
-  "version": "1.0.92",
+  "version": "1.0.96",
   "name": "Grok",
   "description": "Install Grok Build CLI (grok)",
   "documentationURL": "https://x.ai/cli",
   "options": {
     "version": {
       "type": "string",
-      "default": "1.0.92",
+      "default": "1.0.96",
       "description": "Version of Grok to install"
     },
     "channel": {
